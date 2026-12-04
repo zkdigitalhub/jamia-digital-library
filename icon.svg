@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0b493e"/><path d="M256 95c-69-43-132-34-164-21v260c48-18 106-11 164 28 58-39 116-46 164-28V74c-32-13-95-22-164 21Z" fill="none" stroke="#e6c98c" stroke-width="20" stroke-linejoin="round"/><path d="M256 95v267M128 150c36-6 72 1 103 18M384 150c-36-6-72 1-103 18M128 210c36-6 72 1 103 18M384 210c-36-6-72 1-103 18" fill="none" stroke="#e6c98c" stroke-width="13" stroke-linecap="round"/><path d="M256 395c-49-31-104-39-164-24v43c61-15 115-7 164 24 49-31 103-39 164-24v-43c-60-15-115-7-164 24Z" fill="#e6c98c"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b4038"/><stop offset="1" stop-color="#176a58"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M256 106C187 63 124 72 92 85V345C140 327 198 334 256 373C314 334 372 327 420 345V85C388 72 325 63 256 106Z" fill="none" stroke="#ead5a4" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 106V373M128 160C164 154 200 161 231 178M384 160C348 154 312 161 281 178M128 220C164 214 200 221 231 238M384 220C348 214 312 221 281 238" fill="none" stroke="#ead5a4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 399C207 368 152 360 92 375V418C153 403 207 411 256 442C305 411 359 403 420 418V375C360 360 305 368 256 399Z" fill="#ead5a4"/>
+</svg>
