@@ -1,17 +1,27 @@
 {
   "name": "جامعہ ڈیجیٹل لائبریری | Jamia Digital Library",
   "short_name": "جامعہ لائبریری",
-  "description": "اردو کتابوں کی ڈیجیٹل لائبریری",
+  "description": "اردو، اسلامی اور علمی کتابوں کی ڈیجیٹل لائبریری",
   "lang": "ur",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#f4f7f5",
   "theme_color": "#0b4038",
   "icons": [
-    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
-    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},
-    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
