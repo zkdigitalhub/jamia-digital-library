@@ -1,0 +1,13 @@
+{
+  "name": "جامعہ ڈیجیٹل لائبریری | Jamia Digital Library",
+  "short_name": "جامعہ لائبریری",
+  "description": "اردو کتابوں کی ڈیجیٹل لائبریری",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f4",
+  "theme_color": "#0b493e",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -1,0 +1,30 @@
+name: Refresh Urdu book discovery catalogue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 2 * * 1'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Fetch public discovery metadata
+        run: python scripts/update_catalog.py
+      - name: Commit catalogue changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add database/books.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Urdu book discovery catalogue"
+            git push
+          else
+            echo "No catalogue changes."
+          fi

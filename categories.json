@@ -1,0 +1,13 @@
+[
+  {"id":"quran","name":"قرآن و تفسیر","icon":"۞"},
+  {"id":"hadith","name":"حدیث و شروح","icon":"❖"},
+  {"id":"fiqh","name":"فقہ و فتاویٰ","icon":"⚖"},
+  {"id":"seerah","name":"سیرت و تاریخ","icon":"☾"},
+  {"id":"islamic","name":"اسلامیات","icon":"✧"},
+  {"id":"adab","name":"اردو ادب","icon":"✒"},
+  {"id":"poetry","name":"شاعری و دیوان","icon":"❋"},
+  {"id":"novel","name":"ناول و افسانے","icon":"▧"},
+  {"id":"education","name":"تعلیم و نصاب","icon":"⌑"},
+  {"id":"science","name":"سائنس و معلومات","icon":"⚗"},
+  {"id":"general","name":"عمومی مطالعہ","icon":"◈"}
+]

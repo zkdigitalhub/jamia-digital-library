@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b493e">
+  <meta name="description" content="جامعہ ڈیجیٹل لائبریری — اردو کتابوں کی تلاش، مطالعہ اور ذاتی فہرست۔">
+  <title>جامعہ ڈیجیٹل لائبریری | Jamia Digital Library</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#0b493e;--green2:#126657;--gold:#c49a4a;--ink:#172a26;--muted:#6f807b;--paper:#f5f7f4;--card:#fff;--line:#e4eae6;--soft:#eaf2ee;--danger:#a64141;--shadow:0 12px 34px rgba(16,54,45,.08);--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Naskh Arabic","Noto Nastaliq Urdu",serif;line-height:1.75}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.shell{width:min(1180px,calc(100% - 32px));margin:auto}.topline{height:5px;background:linear-gradient(90deg,var(--gold),#e6d2a0,var(--green2))}.header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;box-shadow:0 4px 16px rgba(0,0,0,.025)}.headrow{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brandmark{height:48px;width:48px;border-radius:15px;background:var(--green);color:#f3d99f;display:grid;place-items:center;font-size:27px;box-shadow:0 7px 16px #0b493e25;flex:none}.brandname{font-size:clamp(17px,2.5vw,23px);font-weight:700;color:var(--green);line-height:1.5}.brandeng{font-family:Arial,sans-serif;font-size:10px;letter-spacing:1.2px;color:var(--muted);direction:ltr;text-align:right}.head-actions{display:flex;align-items:center;gap:9px}.iconbtn,.navbtn{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:12px;padding:9px 13px;display:flex;align-items:center;gap:7px}.iconbtn:hover,.navbtn:hover{background:var(--soft)}.hero{background:linear-gradient(125deg,#073c34,#126454 66%,#1c7562);color:white;padding:42px 0 34px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff19;border-radius:50%;width:360px;height:360px;left:-125px;top:-200px}.hero:after{width:230px;height:230px;left:80px;top:-145px}.hero-inner{position:relative;z-index:1;max-width:800px}.eyebrow{font-size:12px;color:#ead9b4;letter-spacing:.4px}.hero h1{font-size:clamp(27px,4.5vw,45px);line-height:1.55;margin:5px 0 4px;font-weight:700}.hero p{margin:0 0 20px;color:#e1eeea;font-size:15px}.searchbar{background:#fff;border-radius:15px;padding:6px;display:flex;gap:6px;max-width:760px;box-shadow:0 12px 30px #001b172e}.searchbar input{min-width:0;flex:1;border:0;outline:0;padding:10px 14px;color:var(--ink);background:transparent}.searchbar button,.primary{border:0;background:var(--gold);color:#1d2a20;border-radius:11px;padding:9px 19px;font-weight:700}.searchbar button:hover,.primary:hover{filter:brightness(.96)}.hero-meta{display:flex;gap:19px;flex-wrap:wrap;margin-top:16px;color:#d3e5df;font-size:12px}.hero-meta span{display:flex;align-items:center;gap:6px}.main{padding:28px 0 70px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 15px}.section-head h2{font-size:22px;color:var(--green);margin:0}.section-head p{font-size:12px;color:var(--muted);margin:0}.category-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:11px;margin-bottom:30px}.cat{border:1px solid var(--line);background:#fff;border-radius:16px;padding:15px 9px;text-align:center;color:var(--green);transition:.18s;min-height:91px}.cat:hover,.cat.active{border-color:#8ab9a9;background:var(--soft);transform:translateY(-2px)}.cat .emoji{font-size:22px;display:block;margin-bottom:5px}.cat span:last-child{font-size:13px;font-weight:600}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 15px;flex-wrap:wrap}.filters{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.select{border:1px solid var(--line);background:#fff;border-radius:11px;padding:8px 11px;color:var(--ink);outline-color:#90b9aa;max-width:100%}.status{font-size:12px;color:var(--muted)}.book-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.book{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 3px 12px rgba(25,60,50,.025);transition:.18s;display:flex;flex-direction:column;min-width:0}.book:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.cover{height:175px;background:linear-gradient(145deg,#e3eee8,#c8ddd2);position:relative;display:grid;place-items:center;overflow:hidden}.cover:before{content:"";position:absolute;inset:12px;border:1px solid #ffffffa8;border-radius:9px}.cover img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.cover-fallback{position:relative;z-index:1;text-align:center;padding:20px;color:var(--green);max-width:90%}.cover-fallback b{font-size:19px;line-height:1.7;display:block}.cover-fallback small{display:block;font-size:11px;margin-top:4px;color:#4f6e62}.book-body{padding:12px 13px 13px;display:flex;flex-direction:column;flex:1}.book-title{font-size:15px;font-weight:700;line-height:1.7;margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:51px}.book-author{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tags{display:flex;gap:5px;flex-wrap:wrap;margin:9px 0}.tag{font-size:10px;color:#3c6c5c;background:#edf5f0;border-radius:20px;padding:2px 8px}.book-actions{display:flex;gap:7px;margin-top:auto;padding-top:7px}.smallbtn{flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 8px;font-size:12px;color:var(--green)}.smallbtn.primary-small{background:var(--green);color:white;border-color:var(--green)}.smallbtn:disabled{opacity:.45;cursor:not-allowed}.fav{position:absolute;z-index:2;top:10px;left:10px;border:0;background:#ffffffed;width:34px;height:34px;border-radius:50%;font-size:18px;color:#8c6356;box-shadow:0 2px 7px #00000014}.fav.saved{color:#bd4f50}.empty,.loading,.errorbox{grid-column:1/-1;border:1px dashed #cbd9d1;border-radius:17px;background:#fff;padding:34px 18px;text-align:center;color:var(--muted)}.empty strong{display:block;color:var(--green);font-size:17px;margin-bottom:6px}.spinner{width:25px;height:25px;border:3px solid #dce9e2;border-top-color:var(--green2);border-radius:50%;animation:spin .8s linear infinite;margin:0 auto 10px}@keyframes spin{to{transform:rotate(360deg)}}.pagination{display:flex;justify-content:center;align-items:center;gap:10px;margin:24px 0}.pagination button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 15px;color:var(--green)}.pagination button:disabled{opacity:.4;cursor:not-allowed}.footer{background:#092f2a;color:#d8e5df;padding:28px 0 22px}.footer-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{font-size:18px;color:#f1dfb8}.footer p{margin:4px 0;font-size:12px;color:#b7ccc4}.footer .credit{text-align:left;direction:ltr;font-family:Arial,sans-serif}.modal-wrap{position:fixed;inset:0;background:#061d19a8;z-index:50;display:none;align-items:center;justify-content:center;padding:14px}.modal-wrap.show{display:flex}.modal{width:min(720px,100%);max-height:min(90vh,850px);overflow:auto;background:#fff;border-radius:20px;box-shadow:0 24px 80px #0005}.modal-head{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}.modal-head h3{margin:0;color:var(--green);font-size:18px}.close{border:0;background:#eff4f1;color:var(--green);width:36px;height:36px;border-radius:10px;font-size:20px}.modal-content{padding:18px}.detail-top{display:flex;gap:18px}.detail-cover{width:125px;height:160px;border-radius:12px;background:var(--soft);display:grid;place-items:center;flex:none;overflow:hidden;color:var(--green);text-align:center;padding:10px}.detail-cover img{width:100%;height:100%;object-fit:cover}.detail-info{min-width:0}.detail-info h2{margin:0 0 6px;color:var(--green);font-size:22px}.detail-info p{margin:3px 0;color:var(--muted);font-size:13px}.detail-desc{margin:17px 0;color:#53645e;font-size:13px;white-space:pre-wrap}.detail-actions{display:flex;gap:9px;flex-wrap:wrap}.detail-actions a,.detail-actions button{border:0;border-radius:10px;padding:9px 14px;font-size:13px}.detail-actions a{background:var(--green);color:white}.detail-actions button{background:var(--soft);color:var(--green)}.reader-frame{width:100%;height:70vh;border:0;background:#f1f1f1}.notice{font-size:11px;color:#7c8984;margin-top:14px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#163f36;color:#fff;padding:9px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:80;font-size:13px;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-nav{display:none}.hidden{display:none!important}.api-note{border:1px solid #dce8e1;background:#f0f6f2;color:#547065;padding:11px 14px;border-radius:12px;font-size:12px;margin:14px 0 20px}.ltr{direction:ltr;unicode-bidi:plaintext;font-family:Arial,sans-serif}
+    @media(max-width:900px){.category-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:620px){.shell{width:min(100% - 22px,1180px)}.headrow{min-height:66px}.brandmark{width:42px;height:42px}.brandeng{font-size:9px}.head-actions .navbtn span{display:none}.hero{padding:29px 0 25px}.hero p{font-size:13px}.searchbar{gap:3px}.searchbar input{padding:8px;font-size:13px}.searchbar button{padding:8px 13px;font-size:13px}.hero-meta{gap:10px}.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.cat{min-height:78px;padding:10px 5px}.cat span:last-child{font-size:11px}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cover{height:148px}.book-body{padding:10px}.book-title{font-size:13px;min-height:45px}.book-author{font-size:11px}.smallbtn{font-size:11px;padding:6px 4px}.toolbar{align-items:flex-start}.section-head h2{font-size:19px}.main{padding-top:22px;padding-bottom:85px}.mobile-nav{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:7px 10px max(7px,env(safe-area-inset-bottom));justify-content:space-around}.mobile-nav button{border:0;background:transparent;color:#71837c;display:flex;flex-direction:column;align-items:center;gap:0;font-size:10px}.mobile-nav button strong{font-size:19px;font-weight:400}.mobile-nav button.active{color:var(--green)}.footer .credit{text-align:right}.detail-top{gap:11px}.detail-cover{width:95px;height:130px}.detail-info h2{font-size:18px}.modal-wrap{padding:7px}.modal{border-radius:16px}}
+    @media(max-width:360px){.book-grid{grid-template-columns:1fr}.cover{height:180px}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="header">
+    <div class="shell headrow">
+      <a class="brand" href="#home" aria-label="جامعہ ڈیجیٹل لائبریری ہوم">
+        <div class="brandmark" aria-hidden="true">ک</div>
+        <div><div class="brandname">جامعہ ڈیجیٹل لائبریری</div><div class="brandeng">JAMIA DIGITAL LIBRARY</div></div>
+      </a>
+      <div class="head-actions">
+        <button class="navbtn" id="savedTop" type="button">♡ <span>پسندیدہ کتابیں</span></button>
+        <button class="iconbtn" id="reloadBtn" type="button" title="تازہ کریں" aria-label="تازہ کریں">↻</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="shell hero-inner">
+      <div class="eyebrow">علم، مطالعہ اور تحقیق کا ڈیجیٹل مرکز</div>
+      <h1>کتابوں کی دنیا، آپ کی دسترس میں</h1>
+      <p>اردو کتابیں تلاش کریں، مطالعہ کریں اور اپنی پسندیدہ فہرست میں محفوظ رکھیں۔</p>
+      <form class="searchbar" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="کتاب، مصنف یا موضوع تلاش کریں..." autocomplete="off" aria-label="کتاب تلاش کریں">
+        <button type="submit">تلاش کریں</button>
+      </form>
+      <div class="hero-meta"><span>◈ اردو کتابوں کی تلاش</span><span>◈ موضوعاتی درجہ بندی</span><span>◈ پسندیدہ فہرست</span></div>
+    </div>
+  </section>
+
+  <main class="main shell">
+    <section aria-labelledby="catHeading">
+      <div class="section-head"><div><h2 id="catHeading">کتابی شعبہ جات</h2><p>اپنی دلچسپی کے مطابق شعبہ منتخب کریں</p></div></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section aria-labelledby="booksHeading">
+      <div class="section-head"><div><h2 id="booksHeading">کتابوں کا ذخیرہ</h2><p id="subheading">انٹرنیٹ آرکائیو اور لائبریری کی اپنی فہرست سے نتائج</p></div><span class="status" id="resultCount" aria-live="polite">تیاری جاری ہے…</span></div>
+      <div class="api-note" id="apiNote">کتابیں دستیاب آن لائن کیٹلاگ سے تلاش کی جاتی ہیں۔ ہر کتاب کا اصل مطالعہ یا PDF لنک اس کے ماخذ پر منحصر ہے۔</div>
+      <div class="toolbar">
+        <div class="filters">
+          <select id="sortSelect" class="select" aria-label="ترتیب"><option value="downloads desc">زیادہ پڑھی جانے والی</option><option value="title asc">عنوان کے مطابق</option><option value="date desc">نئی اشاعت پہلے</option></select>
+          <select id="sourceSelect" class="select" aria-label="ماخذ"><option value="all">تمام ماخذ</option><option value="archive">Internet Archive</option><option value="local">لائبریری کی اپنی فہرست</option></select>
+        </div>
+        <span class="status" id="pageLabel"></span>
+      </div>
+      <div class="book-grid" id="bookGrid"><div class="loading"><div class="spinner"></div>کتابیں تلاش کی جا رہی ہیں…</div></div>
+      <div class="pagination" id="pagination"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div><strong>جامعہ ڈیجیٹل لائبریری</strong><p>علم کے فروغ اور مطالعے کی سہولت کے لیے ایک ڈیجیٹل پلیٹ فارم۔</p></div>
+      <div class="credit"><strong>ZK Digital Hub</strong><p>Developed by Hafiz Khalid Mahmood</p><p><a href="https://github.com/zkdigitalhub/jamia-digital-library" target="_blank" rel="noopener">GitHub Repository ↗</a></p></div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="موبائل نیویگیشن">
+    <button class="active" data-view="home"><strong>⌂</strong>ہوم</button>
+    <button data-view="categories"><strong>▦</strong>شعبہ جات</button>
+    <button data-view="saved"><strong>♡</strong>پسندیدہ</button>
+    <button data-view="about"><strong>ⓘ</strong>تعارف</button>
+  </nav>
+
+  <div class="modal-wrap" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal"><div class="modal-head"><h3 id="modalTitle">کتاب کی تفصیل</h3><button class="close" data-close="detailModal" aria-label="بند کریں">×</button></div><div class="modal-content" id="detailContent"></div></div>
+  </div>
+  <div class="modal-wrap" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="modal"><div class="modal-head"><h3 id="readerTitle">آن لائن مطالعہ</h3><button class="close" data-close="readerModal" aria-label="بند کریں">×</button></div><div id="readerContent"></div></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+'use strict';
+/* CONFIGURATION: set a public raw JSON URL after database/books.json is committed. */
+const CONFIG = {
+  githubCatalogUrl: 'https://raw.githubusercontent.com/zkdigitalhub/jamia-digital-library/main/database/books.json',
+  categoriesUrl: './database/categories.json',
+  archiveSearchUrl: 'https://archive.org/advancedsearch.php',
+  archiveMetadataUrl: 'https://archive.org/metadata/',
+  cloudPublicBaseUrl: '' // Optional: public Cloudflare R2/Supabase Storage base URL, without trailing slash.
+};
+const CATEGORIES = [
+  {id:'all',name:'تمام کتابیں',icon:'▤',keys:[]},
+  {id:'quran',name:'قرآن و تفسیر',icon:'۞',keys:['quran','koran','tafseer','tafsir','قرآن','تفسیر']},
+  {id:'hadith',name:'حدیث و شروح',icon:'❖',keys:['hadith','hadees','بخاری','مسلم','حدیث','سنن']},
+  {id:'fiqh',name:'فقہ و فتاویٰ',icon:'⚖',keys:['fiqh','fatwa','فقہ','فتاویٰ','مسائل']},
+  {id:'seerah',name:'سیرت و تاریخ',icon:'☾',keys:['seerat','sirah','history','سیرت','تاریخ']},
+  {id:'islamic',name:'اسلامیات',icon:'✧',keys:['islam','islamic','اسلام','دینی']},
+  {id:'adab',name:'اردو ادب',icon:'✒',keys:['urdu literature','ادب','مقالہ']},
+  {id:'poetry',name:'شاعری و دیوان',icon:'❋',keys:['poetry','poem','شاعری','کلام','دیوان','اقبال','غالب']},
+  {id:'novel',name:'ناول و افسانے',icon:'▧',keys:['novel','fiction','افسانہ','ناول','کہانی']},
+  {id:'education',name:'تعلیم و نصاب',icon:'⌑',keys:['education','textbook','تعلیم','نصاب','درس']},
+  {id:'science',name:'سائنس و معلومات',icon:'⚗',keys:['science','سائنس','معلومات','طبی']},
+  {id:'general',name:'عمومی مطالعہ',icon:'◈',keys:['general','متفرق','عمومی']}
+];
+const state = {page:1,rows:24,total:0,query:'',category:'all',view:'home',items:[],localBooks:[],favorites:new Set(readStore('jdl_favorites',[])),savedBooks:readStore('jdl_saved_books',[]),busy:false,controller:null,archiveAvailable:true};
+const $ = s => document.querySelector(s);
+function readStore(key,fallback){try{const v=JSON.parse(localStorage.getItem(key));return v??fallback}catch{return fallback}}
+function writeStore(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch{toast('اس براؤزر میں محفوظ کرنے کی جگہ دستیاب نہیں۔')}}
+function escapeHtml(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function safeHttpUrl(value){try{const u=new URL(String(value||''),location.href);return (u.protocol==='https:'||u.protocol==='http:')?u.href:''}catch{return ''}}
+function cleanText(v){if(Array.isArray(v))return v.map(x=>String(x)).join('، ');return v==null?'':String(v)}
+function toast(msg){const el=$('#toast');el.textContent=msg;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2600)}
+function setBusy(on){state.busy=on;$('#resultCount').textContent=on?'تلاش جاری ہے…':`${state.total.toLocaleString('en-US')} نتائج`}
+function normalizeBook(b,source='local'){
+  const id=cleanText(b.id||b.identifier||b.source_id||b.archive_id);
+  return {id,title:cleanText(b.title||b.name||'بلا عنوان'),author:cleanText(b.author||b.creator||b.authors||'نامعلوم مصنف'),date:cleanText(b.year||b.date||''),description:cleanText(b.description||''),subjects:cleanText(b.subjects||b.subject||''),category:cleanText(b.category||''),cover:safeHttpUrl(b.cover||b.cover_url||(id&&source==='archive'?`https://archive.org/services/img/${encodeURIComponent(id)}`:'')),source:cleanText(b.source||source),source_id:cleanText(b.source_id||id),pdf_url:cleanText(b.pdf_url||b.pdf||''),read_url:cleanText(b.read_url||''),cloud_path:cleanText(b.cloud_path||''),license:cleanText(b.license||b.licenseurl||''),downloads:Number(b.downloads||0),verified:!!b.verified};
+}
+function catFor(book){const hay=(book.title+' '+book.author+' '+book.subjects+' '+book.category).toLocaleLowerCase();for(const c of CATEGORIES.slice(1)){if(c.keys.some(k=>hay.includes(k.toLocaleLowerCase())))return c.name}return book.category||'عمومی مطالعہ'}
+function renderCategories(){
+  $('#categoryGrid').innerHTML=CATEGORIES.map(c=>`<button class="cat ${state.category===c.id?'active':''}" data-category="${c.id}" type="button"><span class="emoji">${c.icon}</span><span>${escapeHtml(c.name)}</span></button>`).join('');
+  $('#categoryGrid').querySelectorAll('[data-category]').forEach(b=>b.addEventListener('click',()=>{state.category=b.dataset.category;state.page=1;state.view='home';renderCategories();loadBooks()}));
+}
+function makeArchiveQuery(){
+  const base='mediatype:texts AND (language:urd OR language:Urdu)';
+  const words=state.query.trim();let extra='';
+  if(words){const q=words.replace(/[+\-!(){}\[\]^"~*?:\\/]/g,' ').trim().slice(0,100);if(q)extra=` AND (title:(${q}) OR creator:(${q}) OR subject:(${q}))`}
+  const cat=CATEGORIES.find(c=>c.id===state.category);if(cat&&cat.id!=='all'){
+    const words2=cat.keys.filter(k=>/^[a-z0-9 ]+$/i.test(k)).slice(0,5);
+    if(words2.length)extra+=` AND (${words2.map(k=>`title:"${k}" OR subject:"${k}"`).join(' OR ')})`;
+  }
+  return base+extra;
+}
+async function fetchJson(url,timeout=16000){const ctrl=new AbortController();const t=setTimeout(()=>ctrl.abort(),timeout);try{const r=await fetch(url,{signal:ctrl.signal,headers:{Accept:'application/json'}});if(!r.ok)throw new Error(`HTTP ${r.status}`);return await r.json()}finally{clearTimeout(t)}}
+async function getLocalBooks(){
+  try{const j=await fetchJson(CONFIG.githubCatalogUrl,9000);const arr=Array.isArray(j)?j:(j.books||[]);return arr.map(b=>normalizeBook(b,'local')).filter(b=>b.id&&b.title)}catch{return []}
+}
+async function searchArchive(){
+  const params=new URLSearchParams({q:makeArchiveQuery(),fl:'identifier,title,creator,date,subject,description,downloads,language',rows:String(state.rows),page:String(state.page),output:'json',sort:$('#sortSelect').value});
+  const data=await fetchJson(`${CONFIG.archiveSearchUrl}?${params.toString()}`);const response=data.response||{};return {total:Number(response.numFound||0),items:(response.docs||[]).map(d=>normalizeBook({identifier:d.identifier,title:d.title,creator:d.creator,date:d.date,subject:d.subject,description:d.description,downloads:d.downloads,cover:`https://archive.org/services/img/${encodeURIComponent(d.identifier)}`,source:'Internet Archive',source_id:d.identifier},'archive'))};
+}
+function selectedItems(archiveItems,localItems){
+  let arr=[];const source=$('#sourceSelect').value;
+  if(source!=='archive')arr=arr.concat(localItems);
+  if(source!=='local')arr=arr.concat(archiveItems);
+  const q=state.query.trim().toLocaleLowerCase();if(q)arr=arr.filter(b=>(b.title+' '+b.author+' '+b.subjects).toLocaleLowerCase().includes(q)||b.source==='Internet Archive');
+  if(state.category!=='all'){
+    const c=CATEGORIES.find(x=>x.id===state.category);if(c)arr=arr.filter(b=>c.keys.some(k=>(b.title+' '+b.author+' '+b.subjects+' '+b.category).toLocaleLowerCase().includes(k.toLocaleLowerCase()))||b.category===c.name);
+  }
+  const seen=new Set();return arr.filter(b=>{const k=(b.source_id||b.id||b.title).toLowerCase();if(!k||seen.has(k))return false;seen.add(k);return true});
+}
+async function loadBooks(){
+  if(state.controller)state.controller.abort();state.controller=new AbortController();setBusy(true);$('#bookGrid').innerHTML='<div class="loading"><div class="spinner"></div>کتابیں تلاش کی جا رہی ہیں…</div>';$('#pagination').innerHTML='';
+  $('#subheading').textContent=state.view==='saved'?'آپ کی محفوظ کردہ کتابیں':state.category==='all'?'انٹرنیٹ آرکائیو اور لائبریری کی اپنی فہرست سے نتائج':`منتخب شعبہ: ${CATEGORIES.find(c=>c.id===state.category)?.name||''}`;
+  try{
+    if(state.view==='saved'){
+      const saved=state.savedBooks.map(b=>normalizeBook(b,b.source||'local'));state.items=saved;state.total=saved.length;renderBooks();return;
+    }
+    const localPromise=getLocalBooks();let archive={total:0,items:[]};
+    try{archive=await searchArchive();state.archiveAvailable=true}catch(err){state.archiveAvailable=false;console.warn('Internet Archive search failed:',err)}
+    state.localBooks=await localPromise;state.items=selectedItems(archive.items,state.localBooks);state.total=state.items.length;
+    if($('#sourceSelect').value==='archive'&&archive.total)state.total=archive.total;
+    if(!state.archiveAvailable&&state.localBooks.length===0){$('#apiNote').textContent='آن لائن کیٹلاگ سے رابطہ نہیں ہو سکا۔ انٹرنیٹ کنکشن چیک کریں یا database/books.json میں اپنی کتابیں شامل کریں۔'}else{$('#apiNote').textContent='کتابوں کے نتائج Internet Archive اور GitHub کی اپنی فہرست سے آتے ہیں۔ دستیابی، مطالعے اور ڈاؤن لوڈ کی شرائط ہر کتاب کے اصل صفحے پر دیکھیے۔'}
+    renderBooks();
+  }catch(err){console.error(err);$('#bookGrid').innerHTML='<div class="errorbox">کتابیں لوڈ نہیں ہو سکیں۔ براہِ کرم انٹرنیٹ کنکشن چیک کرکے دوبارہ کوشش کریں۔</div>';$('#resultCount').textContent='خرابی';}
+  finally{setBusy(false)}
+}
+function coverHtml(b){const has=b.cover?`<img loading="lazy" src="${escapeHtml(b.cover)}" alt="${escapeHtml(b.title)} کا سرورق" onerror="this.remove()">`:'';return `<div class="cover">${has}<button class="fav ${state.favorites.has(b.id)?'saved':''}" data-fav="${escapeHtml(b.id)}" title="پسندیدہ" aria-label="پسندیدہ میں شامل کریں">${state.favorites.has(b.id)?'♥':'♡'}</button><div class="cover-fallback"><b>${escapeHtml(b.title)}</b><small>${escapeHtml(b.author)}</small></div></div>`}
+function renderBooks(){
+  const grid=$('#bookGrid');$('#resultCount').textContent=`${state.items.length.toLocaleString('en-US')} کتابیں`;
+  if(!state.items.length){grid.innerHTML='<div class="empty"><strong>اس تلاش میں کوئی کتاب نہیں ملی</strong>الفاظ تبدیل کرکے دوبارہ تلاش کریں، یا اپنی GitHub فہرست میں کتاب شامل کریں۔</div>';$('#pagination').innerHTML='';return}
+  grid.innerHTML=state.items.map((b,i)=>`<article class="book">${coverHtml(b)}<div class="book-body"><h3 class="book-title">${escapeHtml(b.title)}</h3><div class="book-author">مصنف: ${escapeHtml(b.author||'نامعلوم')}</div><div class="tags"><span class="tag">${escapeHtml(catFor(b))}</span><span class="tag">${escapeHtml(b.source||'کتب خانہ')}</span></div><div class="book-actions"><button class="smallbtn primary-small" data-detail="${i}">تفصیل</button><button class="smallbtn" data-save="${i}">${state.savedBooks.some(x=>(x.source_id||x.id)===(b.source_id||b.id))?'محفوظ':'فہرست میں + '}</button></div></div></article>`).join('');
+  grid.querySelectorAll('[data-detail]').forEach(btn=>btn.addEventListener('click',()=>showDetails(state.items[Number(btn.dataset.detail)])));
+  grid.querySelectorAll('[data-save]').forEach(btn=>btn.addEventListener('click',()=>saveBook(state.items[Number(btn.dataset.save)])));
+  grid.querySelectorAll('[data-fav]').forEach(btn=>btn.addEventListener('click',()=>toggleFavorite(btn.dataset.fav)));
+  const pages=Math.max(1,Math.ceil(state.total/state.rows));$('#pageLabel').textContent=`صفحہ ${state.page} از ${pages}`;
+  $('#pagination').innerHTML=state.view==='saved'?'':`<button id="prevPage" ${state.page<=1?'disabled':''}>پچھلا</button><span class="status">${state.page} / ${pages}</span><button id="nextPage" ${state.page>=pages?'disabled':''}>اگلا</button>`;
+  $('#prevPage')?.addEventListener('click',()=>{state.page=Math.max(1,state.page-1);loadBooks()});$('#nextPage')?.addEventListener('click',()=>{state.page++;loadBooks()});
+}
+function toggleFavorite(id){if(state.favorites.has(id))state.favorites.delete(id);else state.favorites.add(id);writeStore('jdl_favorites',[...state.favorites]);renderBooks();toast(state.favorites.has(id)?'پسندیدہ کتابوں میں شامل ہوگئی':'پسندیدہ فہرست سے نکال دی گئی')}
+function saveBook(book){const key=book.source_id||book.id;if(state.savedBooks.some(x=>(x.source_id||x.id)===key)){toast('یہ کتاب پہلے ہی محفوظ ہے');return}state.savedBooks.unshift(book);writeStore('jdl_saved_books',state.savedBooks);toast('کتاب آپ کی فہرست میں محفوظ ہوگئی');renderBooks()}
+function cloudUrl(book){if(book.cloud_path&&CONFIG.cloudPublicBaseUrl)return safeHttpUrl(`${CONFIG.cloudPublicBaseUrl.replace(/\/$/,'')}/${book.cloud_path.split('/').map(encodeURIComponent).join('/')}`);return safeHttpUrl(book.pdf_url||'')}
+async function getArchivePdf(book){if(book.pdf_url)return book.pdf_url;if(!book.source_id)return '';const meta=await fetchJson(CONFIG.archiveMetadataUrl+encodeURIComponent(book.source_id));const files=meta.files||[];const pdfs=files.filter(f=>/\.pdf$/i.test(f.name||'')&&!String(f.name).toLowerCase().includes('_text'));const file=pdfs.find(f=>/text pdf/i.test(f.format||''))||pdfs[0];if(!file)return '';return `https://archive.org/download/${encodeURIComponent(book.source_id)}/${file.name.split('/').map(encodeURIComponent).join('/')}`}
+function openModal(id){$('#'+id).classList.add('show');document.body.style.overflow='hidden'}function closeModal(id){$('#'+id).classList.remove('show');if(!document.querySelector('.modal-wrap.show'))document.body.style.overflow=''}
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>closeModal(b.dataset.close)));document.querySelectorAll('.modal-wrap').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal(m.id)}));document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.modal-wrap.show').forEach(m=>closeModal(m.id))});
+async function showDetails(book){
+  const content=$('#detailContent');$('#modalTitle').textContent='کتاب کی تفصیل';content.innerHTML='<div class="loading"><div class="spinner"></div>تفصیلات حاصل کی جا رہی ہیں…</div>';openModal('detailModal');let pdf=cloudUrl(book);let metadataUrl=safeHttpUrl(book.source_id?`https://archive.org/details/${encodeURIComponent(book.source_id)}`:book.read_url);
+  if(book.source==='Internet Archive'&&!pdf){try{pdf=safeHttpUrl(await getArchivePdf(book))}catch(e){console.warn('PDF metadata unavailable',e)}}
+  const cover=book.cover?`<img src="${escapeHtml(book.cover)}" alt="سرورق" onerror="this.remove()">`:'کتاب';
+  content.innerHTML=`<div class="detail-top"><div class="detail-cover">${cover}</div><div class="detail-info"><h2>${escapeHtml(book.title)}</h2><p>مصنف: ${escapeHtml(book.author||'نامعلوم')}</p><p>سنِ اشاعت: ${escapeHtml(book.date||'معلوم نہیں')}</p><p>شعبہ: ${escapeHtml(catFor(book))}</p><p>ماخذ: ${escapeHtml(book.source||'مقامی فہرست')}</p></div></div><div class="detail-desc">${escapeHtml(book.description||'اس کتاب کی مزید تفصیل اصل ماخذ پر دیکھی جا سکتی ہے۔')}</div><div class="detail-actions">${pdf?`<button id="readPdf" class="primary">PDF مطالعہ</button><a href="${escapeHtml(pdf)}" target="_blank" rel="noopener" download>PDF ڈاؤن لوڈ</a>`:''}${metadataUrl?`<a href="${escapeHtml(metadataUrl)}" target="_blank" rel="noopener">اصل ماخذ کھولیں ↗</a>`:''}<button id="detailSave">میری فہرست میں محفوظ کریں</button></div><div class="notice">نوٹ: کتاب کی دستیابی، معیار، لائسنس اور تقسیم کے حقوق اصل ناشر یا ماخذ کے مطابق مختلف ہو سکتے ہیں۔ استعمال سے پہلے متعلقہ شرائط کی تصدیق کریں۔</div>`;
+  $('#detailSave').addEventListener('click',()=>saveBook(book));$('#readPdf')?.addEventListener('click',()=>{closeModal('detailModal');openReader(book,metadataUrl)});
+}
+function openReader(book,metadataUrl){const src=safeHttpUrl(book.source==='Internet Archive'&&book.source_id?`https://archive.org/embed/${encodeURIComponent(book.source_id)}`:book.read_url||'');$('#readerTitle').textContent=book.title;$('#readerContent').innerHTML=src?`<iframe class="reader-frame" src="${escapeHtml(src)}" title="${escapeHtml(book.title)}" allow="fullscreen" loading="lazy"></iframe><div class="modal-content"><a class="smallbtn" href="${escapeHtml(metadataUrl||src)}" target="_blank" rel="noopener">اصل صفحہ نئی ونڈو میں کھولیں ↗</a></div>`:'<div class="modal-content">اس کتاب کے لیے آن لائن ریڈر دستیاب نہیں۔ تفصیلات میں موجود اصل ماخذ کھولیں۔</div>';openModal('readerModal')}
+function showSaved(){state.view='saved';state.page=1;state.category='all';state.items=state.savedBooks;state.total=state.items.length;renderCategories();$('#booksHeading').textContent='میری محفوظ کتابیں';$('#subheading').textContent='آپ کی اپنی محفوظ کردہ فہرست';renderBooks();document.querySelector('#booksHeading').scrollIntoView({behavior:'smooth',block:'start'})}
+function backHome(){state.view='home';state.page=1;$('#booksHeading').textContent='کتابوں کا ذخیرہ';renderCategories();loadBooks();window.scrollTo({top:0,behavior:'smooth'})}
+$('#searchForm').addEventListener('submit',e=>{e.preventDefault();state.query=$('#searchInput').value.trim();state.page=1;state.view='home';$('#booksHeading').textContent='تلاش کے نتائج';loadBooks()});$('#sortSelect').addEventListener('change',()=>{state.page=1;loadBooks()});$('#sourceSelect').addEventListener('change',()=>{state.page=1;loadBooks()});$('#reloadBtn').addEventListener('click',()=>loadBooks());$('#savedTop').addEventListener('click',showSaved);
+document.querySelectorAll('.mobile-nav button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.mobile-nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');if(b.dataset.view==='saved')showSaved();else if(b.dataset.view==='home')backHome();else if(b.dataset.view==='categories')$('#catHeading').scrollIntoView({behavior:'smooth'});else if(b.dataset.view==='about')toast('Developed by ZK Digital Hub — Hafiz Khalid Mahmood')}));
+async function init(){renderCategories();try{const cats=await fetchJson(CONFIG.categoriesUrl,5000);if(Array.isArray(cats)&&cats.length)console.info('Custom categories loaded',cats.length)}catch{}if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(e=>console.warn('Service worker unavailable',e));loadBooks()}
+init();
+</script>
+</body>
+</html>
