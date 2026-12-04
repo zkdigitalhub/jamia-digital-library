@@ -1,29 +1,25 @@
-جامعہ ڈیجیٹل لائبریری — اپڈیٹ V4
+جامعہ ڈیجیٹل لائبریری — حتمی اپڈیٹ V5
 
-اس ورژن میں شامل تبدیلیاں:
-- کتاب کے نام، مصنف کے نام اور کیٹیگری کے لحاظ سے الگ الگ سرچ موڈ۔
-- مکمل مقامی کیٹلاگ کے کل کتب، منفرد مصنفین اور کیٹیگریز کی تعداد۔
-- تمام کتابوں، مصنفین اور کیٹیگریز کے نام الگ الگ اسکرول فہرستوں میں؛ ہر نام پر ٹیپ کرکے اسی بنیاد پر سرچ۔
-- سرچ نتائج کی تعداد اور کل مقامی کتب کی تعداد الگ الگ۔
-- Noto Sans Arabic فونٹ، Noto Naskh Arabic بطور متبادل۔
-- انٹرفیس سے GitHub Repository کا براہِ راست لنک ہٹا دیا گیا؛ عوامی ذخائر سے ملنے والی PDF فائلیں سرچ میں آ سکتی ہیں۔
-- پچھلی خصوصیات برقرار: موبائل نیویگیشن، وائس سرچ، فل اسکرین مطالعہ، متعدد جلدیں، پسندیدہ کتابیں، آف لائن PDF محفوظ کرنا اور PWA۔
+اہم خصوصیات
+- پہلی بار کھلتے ہی Internet Archive کے اردو کتابی metadata اور دستیاب عوامی ریکارڈ لوڈ کیے جاتے ہیں۔
+- سرچ میں Internet Archive، Google Books، Open Library اور GitHub public repositories کے PDF files تلاش ہوتے ہیں۔
+- GitHub repository کا URL کارڈ/انٹرفیس میں نہیں دکھایا جاتا؛ کارڈ پر PDF کا مطالعہ/اوپن ایکشن دکھتا ہے۔
+- کتب، مصنفین اور کیٹیگریز کی مکمل فہرستیں الگ اور searchable، نام پر ٹیپ سے فلٹر۔
+- مجموعی کتابی ریکارڈ، منفرد مصنفین اور کیٹیگریز کی تعداد live loaded catalogue کے مطابق۔
+- موبائل responsive layout، Noto Sans Arabic + Noto Naskh Arabic، voice search، جلد وار لنکس، fullscreen reader، favorites اور offline PDF ذخیرہ۔
 
-GitHub Pages پر اپڈیٹ کرنے کا طریقہ:
-1. ZIP فائل Extract کریں۔
-2. index.html، sw.js، manifest.webmanifest، icon.svg، icon-192.png اور icon-512.png کو اپنے GitHub Repository کے Root میں Replace کریں۔
+GitHub پر فائلیں
+1. index.html کو Root میں replace کریں۔
+2. sw.js کو Root میں replace کریں۔
 3. books.json اور categories.json کو Root میں برقرار رکھیں۔
-4. GitHub Pages اپڈیٹ ہونے کے بعد موبائل Chrome میں سائٹ دوبارہ کھولیں۔ پرانا ورژن نظر آئے تو Site settings میں جا کر اس سائٹ کا cache/storage صاف کریں۔
+4. manifest.webmanifest اور تینوں icon files موجود رکھیں۔
+5. Hard refresh کریں یا Chrome میں Site settings > Storage > Clear data کے بعد دوبارہ کھولیں۔
 
-کتابوں کا JSON فارمیٹ:
-{"books":[{"id":"book-1","title":"کتاب کا نام","author":"مصنف","category":"حدیث و شروح","volumes":[{"id":"1","title":"جلد اول","pdf_url":"https://.../vol1.pdf"},{"id":"2","title":"جلد دوم","pdf_url":"https://.../vol2.pdf"}]}]}
-
-اہم وضاحتیں:
-- کل کتب کی تعداد اور تینوں ناموں کی فہرستیں مقامی books.json اور categories.json کے ریکارڈز سے بنتی ہیں۔ آن لائن ذخائر کے نتائج الگ سرچ نتائج میں شامل ہوتے ہیں۔ لہٰذا مکمل کیٹلاگ دکھانے کے لیے books.json میں آپ کی تمام کتابیں موجود ہونا ضروری ہے۔
-- Noto Sans Arabic فونٹ Google Fonts سے لوڈ ہوتا ہے؛ ابتدائی لوڈ کے لیے انٹرنیٹ درکار ہو سکتا ہے۔ فونٹ لوڈ نہ ہو تو Noto Naskh Arabic یا ڈیوائس کا sans-serif فونٹ استعمال ہوگا۔
-- وائس سرچ کے لیے SpeechRecognition سپورٹ والا براؤزر اور مائیکروفون کی اجازت درکار ہے۔
-- آف لائن PDF ڈاؤن لوڈ صرف ان بیرونی سرورز سے ممکن ہے جو PDF fetch/CORS کی اجازت دیں۔
-- Google Books اور Open Library بعض کتابوں کے لیے صرف کتابی تفصیل یا مطالعے کا صفحہ دیتے ہیں، ضروری نہیں کہ PDF بھی دستیاب ہو۔
-- GitHub سرچ صرف عوامی ریپوزٹریز میں دستیاب PDF فائلیں تلاش کرتی ہے؛ GitHub API rate limits لاگو ہو سکتی ہیں۔ ریپوزٹری کا لنک ویب ایپ کے انٹرفیس میں ظاہر نہیں ہوتا۔
-
-Developer: Hafiz Khalid Mahmood | ZK Digital Hub
+تکنیکی وضاحت
+- Internet Archive Advanced Search API کتابوں کا metadata فراہم کرتا ہے؛ ہر نتیجے کے لیے PDF یا مکمل رسائی دستیاب ہونا یقینی نہیں۔
+- Google Books/Open Library کے کچھ records صرف metadata یا provider reader تک محدود ہوتے ہیں۔
+- GitHub integration public repository search API اور recursive Git trees سے PDF فائلیں تلاش کرتا ہے؛ GitHub rate limits لاگو ہو سکتی ہیں۔
+- آف لائن PDF download صرف اسی صورت کام کرتا ہے جب اصل ہوسٹ cross-origin fetch/CORS کی اجازت دے۔
+- وائس سرچ کے لیے browser SpeechRecognition اور microphone permission درکار ہے۔
+- Noto Sans Arabic Google Fonts سے load ہوتا ہے؛ آف لائن ہونے پر device fallback font استعمال ہوگا۔
+- کسی تیسرے فریق کی کتاب کو دوبارہ تقسیم کرنے سے پہلے اس کے copyright/licence کی جانچ ضروری ہے۔
